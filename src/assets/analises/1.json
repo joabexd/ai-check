@@ -1,0 +1,11 @@
+{
+  "tituloDaNoticia": "A vacina Pfizer saiu em 2022 para combater o covid...",
+  "numeroUsuario": "5519994122340@s.whatsapp.net",
+  "dataSolicitacao": "2025-11-05T18:27:28.682Z",
+  "fonteDoConteudo": "texto-puro",
+  "conteudoAnalisado": "A vacina Pfizer saiu em 2022 para combater o covid-19",
+  "resultados": {
+    "score": 90,
+    "reasoning": "A afirmação de que a vacina Pfizer 'saiu em 2022' para combater a COVID-19 é imprecisa. A vacina Pfizer-BioNTech foi aprovada para uso emergencial e começou a ser distribuída e aplicada em vários países a partir do final de 2020."
+  }
+}
